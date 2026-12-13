@@ -1,0 +1,10 @@
+services:
+  challenge:
+    image: 04_win11ltsc_ret2win_read_write
+    build:
+      context: .
+      dockerfile: Dockerfile
+    isolation: process
+    ports:
+      - "4444:4444"
+    restart: unless-stopped

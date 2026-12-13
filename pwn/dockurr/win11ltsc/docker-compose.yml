@@ -1,0 +1,26 @@
+services:
+  windows:
+    image: dockurr/windows
+    container_name: win11ltsc
+    environment:
+      VERSION: "11l"
+      RAM_SIZE: "4G"
+      CPU_CORES: "2"
+      DISK_SIZE: "64G"
+      USERNAME: "ctf"
+      PASSWORD: "password"
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - 8006:8006
+      - 3389:3389/tcp
+      - 3389:3389/udp
+      - 4444:4444/tcp
+    volumes:
+      - ./storage:/storage
+      - ./oem:/oem
+      - ${CHALLENGE_DIR}:/shared
+    stop_grace_period: 2m
