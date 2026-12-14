@@ -1,4 +1,4 @@
-# PwnVillage labs
+# Pwn Village labs
 Welcome to the PwnVillage challenges! These exercises are for training and practice, not competition. There's no scoreboard, no prize, and nowhere to submit a flag. When you capture one, you'll know you solved it, and that's the reward. Use whatever helps you learn, including AI assistants, debuggers, write-ups, or a friend looking over your shoulder. Be aware that AI might well one-shot some of these challenges. If you want to do that, it's fine. But you'd be depriving yourself of the only challenge there is, which is doing it yourself, and the only reward there is, which is learning how to do it yourself. The point isn't to finish first. It's to understand how the vulnerability works, try things out, get stuck, and eventually get it working. Take your time, follow your curiosity, and enjoy the process.
 
 [PWN Challenges](https://github.com/PwnVillage/labs/tree/main/pwn)
